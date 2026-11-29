@@ -1,0 +1,2 @@
+# scam-sathi-
+AI model
